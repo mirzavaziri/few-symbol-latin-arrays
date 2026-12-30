@@ -1,0 +1,12 @@
+{
+  "title": "Counting Latin arrays with few symbols: verification code",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Standard-library Python code that recomputes, mostly by exhaustive counting, the number of ways to place the next symbol on an n x n board filled one symbol at a time: double derangements as half a signed sum of menage numbers, three-line rectangles, the leafless-subgraph expansion of the matching polynomial and the resulting integral formula for every step, the tree-basis coefficients of cubic graphs, the universal numbers Phi_e(n) of the fourth symbol, all fourth-symbol counts up to n = 7 (144 or 148 for n = 7), and the four-line rectangle totals and loop expansion up to n = 8.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["Latin rectangles", "double derangements", "menage numbers", "matching polynomial", "leafless subgraphs", "permanents"]
+}
