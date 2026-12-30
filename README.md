@@ -1,5 +1,7 @@
 # Counting Latin arrays with few symbols
 
+Archived version: [doi:10.5281/zenodo.25810643](https://doi.org/10.5281/zenodo.25810643).
+
 Fill an `n x n` board with the symbols `1, 2, ...`, each symbol exactly once in every row and every column, one
 symbol at a time. Symbol `m` is a permutation `x_m` (row to column). The number of ways to place the next
 symbol is the number of permutations `a` with `a(i) != x_m(i)` for all `m`, `i`: the number of perfect matchings
